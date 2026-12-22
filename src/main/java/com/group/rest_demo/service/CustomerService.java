@@ -78,7 +78,6 @@ public class CustomerService {
         // Saving customer to database
         Customer savedCustomer = repository.save(customer);
 
-
         // Sending OTP email
         emailService.sendOtpEmail(
             savedCustomer.getEmail(),
