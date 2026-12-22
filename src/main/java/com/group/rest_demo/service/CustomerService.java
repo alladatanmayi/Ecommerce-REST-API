@@ -73,7 +73,8 @@ public class CustomerService {
 
         customer.setUpdatedAt(now);
 
-
+        customer.setPasswordHash(null);
+        
         // Saving customer to database
         Customer savedCustomer = repository.save(customer);
 
